@@ -1,2 +1,1 @@
-we're learning english.
-
+we're learning python and english.
