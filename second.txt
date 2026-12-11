@@ -1,0 +1,7 @@
+fruits
+
+banana
+orange
+mango 
+peach
+apple
